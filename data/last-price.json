@@ -1,7 +1,7 @@
 {
   "source": "harga-emas.org",
   "url": "https://harga-emas.org",
-  "scrapedAt": "2026-12-08T03:56:27.373Z",
+  "scrapedAt": "2026-12-08T15:09:21.435Z",
   "updateTime": "23 Oktober 2026",
   "buybackPrice": {
     "price": 2421000,
@@ -9,24 +9,6 @@
     "type": "Buyback per gram"
   },
   "antam": [
-    {
-      "weight": 640.44,
-      "weightUnit": "gram",
-      "type": "Antam 640.44g",
-      "sellPrice": 2237617280,
-      "sellPriceFormatted": "Rp 2.237.617.280",
-      "pricePerGram": 3493875,
-      "pricePerGramFormatted": "Rp 3.493.875/gram"
-    },
-    {
-      "weight": 19.92,
-      "weightUnit": "gram",
-      "type": "Antam 19.92g",
-      "sellPrice": 69597677,
-      "sellPriceFormatted": "Rp 69.597.677",
-      "pricePerGram": 3493859,
-      "pricePerGramFormatted": "Rp 3.493.859/gram"
-    },
     {
       "weight": 7,
       "weightUnit": "gram",
@@ -53,15 +35,6 @@
       "sellPriceFormatted": "Rp 2.402.000",
       "pricePerGram": 2402000,
       "pricePerGramFormatted": "Rp 2.402.000/gram"
-    },
-    {
-      "weight": 0.64,
-      "weightUnit": "gram",
-      "type": "Antam 0.64g",
-      "sellPrice": 2237617,
-      "sellPriceFormatted": "Rp 2.237.617",
-      "pricePerGram": 3496277,
-      "pricePerGramFormatted": "Rp 3.496.277/gram"
     }
   ]
 }
