@@ -1,7 +1,7 @@
 {
   "source": "harga-emas.org",
   "url": "https://harga-emas.org",
-  "scrapedAt": "2026-12-23T21:47:00.299Z",
+  "scrapedAt": "2026-12-24T02:10:02.471Z",
   "updateTime": "23 Oktober 2026",
   "buybackPrice": {
     "price": 2421000,
@@ -10,31 +10,22 @@
   },
   "antam": [
     {
-      "weight": 845.56,
+      "weight": 784.48,
       "weightUnit": "gram",
-      "type": "Antam 845.56g",
-      "sellPrice": 2146618400,
-      "sellPriceFormatted": "Rp 2.146.618.400",
-      "pricePerGram": 2538694,
-      "pricePerGramFormatted": "Rp 2.538.694/gram"
+      "type": "Antam 784.48g",
+      "sellPrice": 2147290000,
+      "sellPriceFormatted": "Rp 2.147.290.000",
+      "pricePerGram": 2737214,
+      "pricePerGramFormatted": "Rp 2.737.214/gram"
     },
     {
-      "weight": 26.3,
+      "weight": 24.4,
       "weightUnit": "gram",
-      "type": "Antam 26.3g",
-      "sellPrice": 66767295,
-      "sellPriceFormatted": "Rp 66.767.295",
-      "pricePerGram": 2538680,
-      "pricePerGramFormatted": "Rp 2.538.680/gram"
-    },
-    {
-      "weight": 9,
-      "weightUnit": "gram",
-      "type": "Antam 9g",
-      "sellPrice": 19381410,
-      "sellPriceFormatted": "Rp 19.381.410",
-      "pricePerGram": 2153490,
-      "pricePerGramFormatted": "Rp 2.153.490/gram"
+      "type": "Antam 24.4g",
+      "sellPrice": 66788184,
+      "sellPriceFormatted": "Rp 66.788.184",
+      "pricePerGram": 2737221,
+      "pricePerGramFormatted": "Rp 2.737.221/gram"
     },
     {
       "weight": 7,
@@ -58,19 +49,19 @@
       "weight": 1,
       "weightUnit": "gram",
       "type": "Antam 1g",
-      "sellPrice": 3700000,
-      "sellPriceFormatted": "Rp 3.700.000",
-      "pricePerGram": 3700000,
-      "pricePerGramFormatted": "Rp 3.700.000/gram"
+      "sellPrice": 3649780,
+      "sellPriceFormatted": "Rp 3.649.780",
+      "pricePerGram": 3649780,
+      "pricePerGramFormatted": "Rp 3.649.780/gram"
     },
     {
-      "weight": 0.85,
+      "weight": 0.78,
       "weightUnit": "gram",
-      "type": "Antam 0.85g",
-      "sellPrice": 2146618,
-      "sellPriceFormatted": "Rp 2.146.618",
-      "pricePerGram": 2525433,
-      "pricePerGramFormatted": "Rp 2.525.433/gram"
+      "type": "Antam 0.78g",
+      "sellPrice": 2147290,
+      "sellPriceFormatted": "Rp 2.147.290",
+      "pricePerGram": 2752936,
+      "pricePerGramFormatted": "Rp 2.752.936/gram"
     }
   ]
 }
