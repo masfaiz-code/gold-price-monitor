@@ -1,7 +1,7 @@
 {
   "source": "harga-emas.org",
   "url": "https://harga-emas.org",
-  "scrapedAt": "2026-12-30T16:45:34.788Z",
+  "scrapedAt": "2026-12-30T22:37:49.459Z",
   "updateTime": "23 Oktober 2026",
   "buybackPrice": {
     "price": 2421000,
@@ -10,22 +10,22 @@
   },
   "antam": [
     {
-      "weight": 939.77,
+      "weight": 536.27,
       "weightUnit": "gram",
-      "type": "Antam 939.77g",
-      "sellPrice": 2097561230,
-      "sellPriceFormatted": "Rp 2.097.561.230",
-      "pricePerGram": 2231994,
-      "pricePerGramFormatted": "Rp 2.231.994/gram"
+      "type": "Antam 536.27g",
+      "sellPrice": 2096018400,
+      "sellPriceFormatted": "Rp 2.096.018.400",
+      "pricePerGram": 3908513,
+      "pricePerGramFormatted": "Rp 3.908.513/gram"
     },
     {
-      "weight": 29.23,
+      "weight": 16.68,
       "weightUnit": "gram",
-      "type": "Antam 29.23g",
-      "sellPrice": 65241446,
-      "sellPriceFormatted": "Rp 65.241.446",
-      "pricePerGram": 2232003,
-      "pricePerGramFormatted": "Rp 2.232.003/gram"
+      "type": "Antam 16.68g",
+      "sellPrice": 65193459,
+      "sellPriceFormatted": "Rp 65.193.459",
+      "pricePerGram": 3908481,
+      "pricePerGramFormatted": "Rp 3.908.481/gram"
     },
     {
       "weight": 7,
@@ -49,19 +49,19 @@
       "weight": 1,
       "weightUnit": "gram",
       "type": "Antam 1g",
-      "sellPrice": 3488200,
-      "sellPriceFormatted": "Rp 3.488.200",
-      "pricePerGram": 3488200,
-      "pricePerGramFormatted": "Rp 3.488.200/gram"
+      "sellPrice": 2096018,
+      "sellPriceFormatted": "Rp 2.096.018",
+      "pricePerGram": 2096018,
+      "pricePerGramFormatted": "Rp 2.096.018/gram"
     },
     {
-      "weight": 0.94,
+      "weight": 0.54,
       "weightUnit": "gram",
-      "type": "Antam 0.94g",
-      "sellPrice": 2097561,
-      "sellPriceFormatted": "Rp 2.097.561",
-      "pricePerGram": 2231448,
-      "pricePerGramFormatted": "Rp 2.231.448/gram"
+      "type": "Antam 0.54g",
+      "sellPrice": 2096018,
+      "sellPriceFormatted": "Rp 2.096.018",
+      "pricePerGram": 3881515,
+      "pricePerGramFormatted": "Rp 3.881.515/gram"
     }
   ]
 }
